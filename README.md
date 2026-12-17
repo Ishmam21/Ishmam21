@@ -2,9 +2,9 @@
   <img src="./bannerv2.svg" alt="Ishmam" width="900">
 </p>
 
-Computer science student nearing graduation. I work on machine learning and LLM-based tools in Python, build APIs with FastAPI, and develop applications with Next.js, C#, and ASP.NET Core.
+Computer science student nearing graduation. I work on machine learning and LLM-powered applications in Python, build APIs with FastAPI, and develop full-stack applications with Next.js, C#, and ASP.NET Core.
 
-[Email](mailto:fahimishmam.fm@gmail.com) | [LinkedIn](https://www.linkedin.com/in/fahim-mubarrat-ishmam/) | [Portfolio](https://ishmam-portfolio-two.vercel.app/) | [Seatz Live Demo](https://seatz-h5ena4f4fxdrfwen.indiasouthcentral-01.azurewebsites.net/) | [Insurance Estimator Live Demo](https://insurance-tier-model.vercel.app/)
+[Email](mailto:fahimishmam.fm@gmail.com) | [LinkedIn](https://www.linkedin.com/in/fahim-mubarrat-ishmam/) | [Portfolio](https://ishmam-portfolio-two.vercel.app/) | [Seatz Live Demo](https://seatz-h5ena4f4fxdrfwen.indiasouthcentral-01.azurewebsites.net/) | [ReelNotes Live Demo](https://reel-notes-ten.vercel.app/) | [Insurance Estimator Live Demo](https://insurance-tier-model.vercel.app/)
 
 ---
 
@@ -12,10 +12,10 @@ Computer science student nearing graduation. I work on machine learning and LLM-
 
 - Interested in machine learning, applied AI, and LLM-powered applications.
 - Experience with Python, data analysis, and scikit-learn.
-- Built and deployed a machine learning application using FastAPI and Next.js.
-- Built automated pipelines combining LLM APIs (Groq), content processing, and image generation.
+- Built and deployed machine learning applications using FastAPI and Next.js.
+- Built automated AI pipelines combining LangChain, LLM APIs, audio transcription, content processing, and image generation.
+- Experience with retrieval-augmented generation (RAG), vector databases, and locally hosted LLMs using Chroma and Ollama.
 - Build backend applications with C#, ASP.NET Core, Entity Framework Core, and PostgreSQL.
-- Graphics programming in C++ with OpenGL.
 
 ## Skills
 
@@ -33,13 +33,13 @@ Computer science student nearing graduation. I work on machine learning and LLM-
 
 **LLM & AI Development**
 
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq"> <img src="https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge" alt="LLM APIs"> <img src="https://img.shields.io/badge/Image_Generation-7B61FF?style=for-the-badge" alt="Image generation APIs">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" alt="ChromaDB"> <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq"> <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper"> <img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge" alt="Retrieval-Augmented Generation"> <img src="https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge" alt="LLM APIs"> <img src="https://img.shields.io/badge/Image_Generation-7B61FF?style=for-the-badge" alt="Image generation APIs">
 
 **Currently Learning**
 
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph">
 
-Also: Entity Framework Core, SQL Server, REST APIs, and OpenGL.
+Also: Entity Framework Core, SQLAlchemy, SQL Server, Pydantic, REST APIs, FFmpeg, and OpenGL.
 
 ---
 
@@ -57,6 +57,20 @@ Payment is simulated.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ishmam21/Seat-Booking/main/docs/screenshots/seat-map.png" alt="Seatz seat map" width="640">
+</p>
+
+### ReelNotes
+
+An AI-powered application that converts developer advice from Instagram Reels into structured, evidence-backed AGENTS.md guides. The application uses a background processing pipeline with Groq Whisper for timestamped audio transcription and Gemini through LangChain for advice extraction and guide generation.
+
+Users can manage private playlists, review transcript evidence, access previous guide versions, and export generated Markdown guides. Frontend hosted on Vercel and backend on Render.
+
+**Tech stack:** Python, FastAPI, LangChain, Gemini, Groq Whisper, PostgreSQL, SQLAlchemy, FFmpeg, yt-dlp, Next.js, TypeScript, Vercel, Render.
+
+[Live Demo](https://reel-notes-ten.vercel.app/) | [Source Code](https://github.com/Ishmam21/ReelNotes) | [API Docs](https://reelnotes-c73z.onrender.com/docs)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ishmam21/ReelNotes/main/docs/screenshots/playlist-workspace.png" alt="ReelNotes playlist workspace and generated AGENTS.md guide" width="640">
 </p>
 
 ### Insurance Premium Estimator
@@ -88,6 +102,7 @@ Runs in the terminal with local models and no cloud API key.
 </p>
 
 ---
+
 ## GitHub
 
 <p align="center">
